@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Saya</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><button onclick="showSection('home')" class="active">Home</button></li>
+            <li><button onclick="showSection('media')">Media</button></li>
+            <li><button onclick="showSection('skills')">Skills</button></li>
+            <li><button onclick="showSection('projects')">Projects</button></li>
+            <li><button onclick="showSection('contact')">Contact</button></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <!-- HOME SECTION -->
+        <div id="home" class="section active">
+            <div class="card home-content">
+                <div class="profile-img">👤</div>
+                <h1>Selamat Datang!</h1>
+                <h2>Portfolio Saya</h2>
+                <p style="font-size: 1.2rem; color: #666; max-width: 600px; margin: 0 auto; line-height: 1.8;">
+                    Halo! Saya adalah seorang developer yang passionate dalam menciptakan 
+                    website yang menarik dan fungsional. Explore portfolio saya untuk 
+                    melihat karya dan keahlian yang saya miliki.
+                </p>
+            </div>
+        </div>
+
+        <!-- MEDIA SECTION -->
+        <div id="media" class="section">
+            <h1>Media Gallery</h1>
+            
+            <div class="card">
+                <div class="music-player">
+                    <h2 style="color: white; text-align: center;">🎵 Music Player</h2>
+                    <p id="currentSong" style="text-align: center; margin: 1rem 0;">Pilih lagu dari playlist</p>
+                    <audio id="audioPlayer" preload="none"></audio>
+                    <div class="music-controls">
+                        <button onclick="prevSong()">⏮ Previous</button>
+                        <button onclick="togglePlay()" id="playBtn">▶ Play</button>
+                        <button onclick="nextSong()">Next ⏭</button>
+                    </div>
+                    <div class="playlist">
+                        <div class="song-item" onclick="selectSong(0)">🎵 Song 1 - Anjal gerot</div>
+                        <div class="song-item" onclick="selectSong(1)">🎵 Song 2 - Starlight</div>
+                        <div class="song-item" onclick="selectSong(2)">🎵 Song 3 - Ocean Waves</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>📸 Photo Gallery</h2>
+                <div class="gallery">
+                    <div class="gallery-item" onclick="showImage('Image 1')">🖼️</div>
+                    <div class="gallery-item" onclick="showImage('Image 2')">🖼️</div>
+                    <div class="gallery-item" onclick="showImage('Image 3')">🖼️</div>
+                    <div class="gallery-item" onclick="showImage('Image 4')">🖼️</div>
+                    <div class="gallery-item" onclick="showImage('Image 5')">🖼️</div>
+                    <div class="gallery-item" onclick="showImage('Image 6')">🖼️</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- SKILLS SECTION -->
+        <div id="skills" class="section">
+            <h1>Keahlian Saya</h1>
+            <div class="card">
+                <div class="skills-grid">
+                    <div class="skill-item">
+                        <div class="skill-name">HTML</div>
+                        <div class="skill-bar"><div class="skill-progress" style="width: 90%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-name">CSS</div>
+                        <div class="skill-bar"><div class="skill-progress" style="width: 85%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-name">JavaScript</div>
+                        <div class="skill-bar"><div class="skill-progress" style="width: 10%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-name">UI/UX Design</div>
+                        <div class="skill-bar"><div class="skill-progress" style="width: 75%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-name">Responsive Design</div>
+                        <div class="skill-bar"><div class="skill-progress" style="width: 88%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-name">Problem Solving</div>
+                        <div class="skill-bar"><div class="skill-progress" style="width: 92%"></div></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- PROJECTS SECTION -->
+        <div id="projects" class="section">
+            <h1>Project Saya</h1>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-header">💻</div>
+                    <div class="project-body">
+                        <h3 class="project-title">Website E-Commerce</h3>
+                        <p class="project-desc">
+                            Platform e-commerce modern dengan fitur keranjang belanja, 
+                            sistem pembayaran, dan dashboard admin yang lengkap.
+                        </p>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-header">📱</div>
+                    <div class="project-body">
+                        <h3 class="project-title">Portfolio Website</h3>
+                        <p class="project-desc">
+                            Website portfolio responsif dengan galeri interaktif, 
+                            animasi smooth, dan desain yang eye-catching.
+                        </p>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-header">🎮</div>
+                    <div class="project-body">
+                        <h3 class="project-title">Game Interaktif</h3>
+                        <p class="project-desc">
+                            Game berbasis web dengan JavaScript murni, 
+                            featuring scoring system dan multiple levels.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- CONTACT SECTION -->
+        <div id="contact" class="section">
+            <h1>Hubungi Saya</h1>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <div class="contact-icon">📧</div>
+                        <h3>Email</h3>
+                        <p>zaqialfataillah@gmail.com</p>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">📱</div>
+                        <h3>Telepon</h3>
+                        <p>+62 895-3321-93325</p>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">📍</div>
+                        <h3>Lokasi</h3>
+                        <p>South Tangerang, Indonesia</p>
+                    </div>
+                </div>
+
+                <div class="contact-form">
+                    <h2>Kirim Pesan</h2>
+                    <form id="contactForm" onsubmit="handleSubmit(event)">
+                        <div class="form-group">
+                            <label for="name">Nama Lengkap *</label>
+                            <input type="text" id="name" name="name" required placeholder="Masukkan nama Anda">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" name="email" required placeholder="nama@gmail.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject *</label>
+                            <input type="text" id="subject" name="subject" required placeholder="Perihal pesan">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Pesan *</label>
+                            <textarea id="message" name="message" required placeholder="Tulis pesan Anda di sini..."></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn">📨 Kirim Pesan</button>
+                        <div id="successMessage" class="success-message">
+                            ✅ Pesan berhasil dikirim! Terima kasih telah menghubungi saya.
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL -->
+    <div id="imageModal" class="modal" onclick="closeModal()">
+        <div class="modal-content">
+            <h2 id="modalTitle">Image Preview</h2>
+            <p>Ini adalah preview untuk gambar yang dipilih</p>
+            <button class="close-modal" onclick="closeModal()">Tutup</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
