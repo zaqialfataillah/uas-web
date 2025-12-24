@@ -21,8 +21,8 @@
         <!-- HOME SECTION -->
         <div id="home" class="section active">
             <div class="card home-content">
-                <div class="profile-img">👤</div>
-                <h1>Selamat Datang!</h1>
+                <div class="profile-img"><img src="jakierog.jpg" alt="Profile Picture"></div>
+                <b><p class="p1">Selamat Datang!</p></b>
                 <h2>Portfolio Saya</h2>
                 <p style="font-size: 1.2rem; color: #666; max-width: 600px; margin: 0 auto; line-height: 1.8;">
                     Halo! Saya adalah seorang developer yang passionate dalam menciptakan 
@@ -47,9 +47,9 @@
                         <button onclick="nextSong()">Next ⏭</button>
                     </div>
                     <div class="playlist">
-                        <div class="song-item" onclick="selectSong(0)">🎵 Song 1 - Anjal gerot</div>
-                        <div class="song-item" onclick="selectSong(1)">🎵 Song 2 - Starlight</div>
-                        <div class="song-item" onclick="selectSong(2)">🎵 Song 3 - Ocean Waves</div>
+                        <div class="song-item" onclick="selectSong(0)">🎵 Song 1 - Adelle - All i ask</div>
+                        <div class="song-item" onclick="selectSong(1)">🎵 Song 2 - d4vd - One More Dance</div>
+                        <div class="song-item" onclick="selectSong(2)">🎵 Song 3 - Lana del rey - Cinamon girl</div>
                     </div>
                 </div>
             </div>
@@ -57,12 +57,24 @@
             <div class="card">
                 <h2>📸 Photo Gallery</h2>
                 <div class="gallery">
-                    <div class="gallery-item" onclick="showImage('Image 1')">🖼️</div>
-                    <div class="gallery-item" onclick="showImage('Image 2')">🖼️</div>
-                    <div class="gallery-item" onclick="showImage('Image 3')">🖼️</div>
-                    <div class="gallery-item" onclick="showImage('Image 4')">🖼️</div>
-                    <div class="gallery-item" onclick="showImage('Image 5')">🖼️</div>
-                    <div class="gallery-item" onclick="showImage('Image 6')">🖼️</div>
+                    <div class="gallery-item" onclick="showProject('ferrari1.jpg','Ferrari')">
+                        <img src="ferrari1.jpg" alt="Ferrari 1" class="gallery-thumb">
+                    </div>
+                    <div class="gallery-item" onclick="showProject('mobil2.jpg','Mobil 2')">
+                        <img src="mobil2.jpg" alt="Mobil 2" class="gallery-thumb">
+                    </div>
+                    <div class="gallery-item" onclick="showProject('mobil3.jpg','Mobil 3')">
+                        <img src="mobil3.jpg" alt="Mobil 3" class="gallery-thumb">
+                    </div>
+                    <div class="gallery-item" onclick="showProject('mobil4.jpg','Mobil 4')">
+                        <img src="mobil4.jpg" alt="Mobil 4" class="gallery-thumb">
+                    </div>
+                    <div class="gallery-item" onclick="showProject('mobil5.jpg','Mobil 5')">
+                        <img src="mobil5.jpg" alt="Mobil 5" class="gallery-thumb">
+                    </div>
+                    <div class="gallery-item" onclick="showProject('mobil6.jpg','Mobil 6')">
+                        <img src="mobil6.jpg" alt="Mobil 6" class="gallery-thumb">
+                    </div>
                 </div>
             </div>
         </div>
@@ -74,7 +86,7 @@
                 <div class="skills-grid">
                     <div class="skill-item">
                         <div class="skill-name">HTML</div>
-                        <div class="skill-bar"><div class="skill-progress" style="width: 90%"></div></div>
+                        <div class="skill-bar"><div class="skill-progress" style="width: 80%"></div></div>
                     </div>
                     <div class="skill-item">
                         <div class="skill-name">CSS</div>
@@ -86,7 +98,7 @@
                     </div>
                     <div class="skill-item">
                         <div class="skill-name">UI/UX Design</div>
-                        <div class="skill-bar"><div class="skill-progress" style="width: 75%"></div></div>
+                        <div class="skill-bar"><div class="skill-progress" style="width: 50%"></div></div>
                     </div>
                     <div class="skill-item">
                         <div class="skill-name">Responsive Design</div>
@@ -94,7 +106,7 @@
                     </div>
                     <div class="skill-item">
                         <div class="skill-name">Problem Solving</div>
-                        <div class="skill-bar"><div class="skill-progress" style="width: 92%"></div></div>
+                        <div class="skill-bar"><div class="skill-progress" style="width: 83%"></div></div>
                     </div>
                 </div>
             </div>
@@ -105,35 +117,41 @@
             <h1>Project Saya</h1>
             <div class="projects-grid">
                 <div class="project-card">
-                    <div class="project-header">💻</div>
+                    <div class="project-header">
+                        <img src="projectumur.jpg" alt="project umur" class="project-image" onclick="showProject('projectumur.jpg','Membuat website menghitung umur')">
+                    </div>
                     <div class="project-body">
-                        <h3 class="project-title">Website E-Commerce</h3>
+                        <h3 class="project-title">Membuat website menghitung umur</h3>
                         <p class="project-desc">
-                            Platform e-commerce modern dengan fitur keranjang belanja, 
-                            sistem pembayaran, dan dashboard admin yang lengkap.
+                            Saya membuat website sederhana yang dapat menghitung umur 
+                            berdasarkan tanggal lahir yang diinputkan pengguna.
                         </p>
                     </div>
                 </div>
-                <div class="project-card">
-                    <div class="project-header">📱</div>
-                    <div class="project-body">
-                        <h3 class="project-title">Portfolio Website</h3>
-                        <p class="project-desc">
-                            Website portfolio responsif dengan galeri interaktif, 
-                            animasi smooth, dan desain yang eye-catching.
-                        </p>
+                    <div class="project-card">
+                        <div class="project-header">
+                            <img src="webhotel.jpg" alt="web hotel" class="project-image" onclick="showProject('webhotel.jpg','Website Booking Hotel')">
+                        </div>
+                        <div class="project-body">
+                            <h3 class="project-title">Website Booking Hotel</h3>
+                            <p class="project-desc">
+                                Website sederhana untuk memesan kamar hotel dengan fitur check-in, check-out, dan perhitungan total harga.
+                            </p>
+                        </div>
                     </div>
-                </div>
-                <div class="project-card">
-                    <div class="project-header">🎮</div>
-                    <div class="project-body">
-                        <h3 class="project-title">Game Interaktif</h3>
-                        <p class="project-desc">
-                            Game berbasis web dengan JavaScript murni, 
-                            featuring scoring system dan multiple levels.
-                        </p>
+                    <div class="project-card">
+                        <div class="project-header">
+                            <img src="projecttotalbelanja.jpg" alt="project total belanja" class="project-image" onclick="showProject('projecttotalbelanja.jpg','Aplikasi menghitung total belanja')">
+                        </div>
+                        <div class="project-body">
+                            <h3 class="project-title">Website Hitung Total Belanja</h3>
+                            <p class="project-desc">
+                                Website sederhana untuk menghitung total belanja termasuk diskon dan pajak.
+                            </p>
+                        </div>
                     </div>
-                </div>
+                <!-- Portfolio Website project removed as requested -->
+                <!-- Game Interaktif project removed as requested -->
             </div>
         </div>
 
@@ -145,7 +163,7 @@
                     <div class="contact-card">
                         <div class="contact-icon">📧</div>
                         <h3>Email</h3>
-                        <p>zaqialfataillah@gmail.com</p>
+                        <p><a href="mailto:zaqialfataillah@gmail.com">zaqialfataillah@gmail.com</a></p>
                     </div>
                     <div class="contact-card">
                         <div class="contact-icon">📱</div>
@@ -190,9 +208,10 @@
 
     <!-- MODAL -->
     <div id="imageModal" class="modal" onclick="closeModal()">
-        <div class="modal-content">
+        <div class="modal-content" onclick="event.stopPropagation()">
             <h2 id="modalTitle">Image Preview</h2>
-            <p>Ini adalah preview untuk gambar yang dipilih</p>
+            <img id="modalImage" src="" alt="Preview" style="max-width:100%; border-radius:8px; display:block; margin:1rem auto;">
+            <p id="modalDesc">Ini adalah preview untuk gambar yang dipilih</p>
             <button class="close-modal" onclick="closeModal()">Tutup</button>
         </div>
     </div>

@@ -1,7 +1,7 @@
 let currentSection = 'home';
 let isPlaying = false;
 let currentSongIndex = -1;
-const songs = ['Anjal gerot', 'Starlight', 'Ocean Waves'];
+const songs = ['Adelle - All i ask', 'd4vd - One More Dance', 'Lana del rey - Cinamon girl'];
 // Corresponding audio file names (place the files in the project folder)
 const songFiles = ['song1.mp3', 'song2.mp3', 'song3.mp3'];
 const audio = document.getElementById('audioPlayer');
@@ -66,6 +66,23 @@ function showImage(imageName) {
 
 function closeModal() {
     document.getElementById('imageModal').classList.remove('active');
+}
+
+// Show a project image (src) in the modal with optional title
+function showProject(src, title = '') {
+    const modal = document.getElementById('imageModal');
+    const img = document.getElementById('modalImage');
+    const titleEl = document.getElementById('modalTitle');
+    const descEl = document.getElementById('modalDesc');
+
+    if (titleEl) titleEl.textContent = title || 'Project Preview';
+    if (img) {
+        img.src = src;
+        img.alt = title || 'Project Image';
+        img.style.display = 'block';
+    }
+    if (descEl) descEl.textContent = '';
+    if (modal) modal.classList.add('active');
 }
 
 function togglePlay() {
@@ -135,8 +152,8 @@ function handleSubmit(event) {
     const subject = document.getElementById('subject').value;
     const message = document.getElementById('message').value;
     
-    // Buat mailto link
-    const mailtoLink = `mailto:email@example.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(`Nama: ${name}\nEmail: ${email}\n\nPesan:\n${message}`)}`;
+    // Buat mailto link (arahkan ke email pemilik)
+    const mailtoLink = `mailto:zaqialfataillah@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(`Nama: ${name}\nEmail: ${email}\n\nPesan:\n${message}`)}`;
     
     // Buka email client
     window.location.href = mailtoLink;
